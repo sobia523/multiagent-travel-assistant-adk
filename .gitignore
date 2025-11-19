@@ -1,0 +1,71 @@
+# Python / Project Environment
+.venv/
+venv/
+env/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+
+# uv environment / cache
+.uv/
+.uv-cache/
+uv.lock.backup
+
+
+# Sensitive Files
+.env
+.env.*
+*.key
+*.secret
+*.token
+secrets.json
+
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# Logs & Temp
+*.log
+logs/
+tmp/
+temp/
+
+
+# Build / Output
+dist/
+build/
+*.egg-info/
+.cache/
+
+
+# Project Specific (Travel Planner)
+# Compiled Python cache inside travel_planner
+travel_planner/__pycache__/
+travel_planner/**/*.pyc
+
+
+# Ignore exports or generated artifacts
+exports/
+outputs/
+data_cache/
+
+
+# Jupyter / Notebook Stuff (if any)
+.ipynb_checkpoints/
+*.ipynb.json
+
+
+# Backup Files
+*~
+*.bak
+*.old
